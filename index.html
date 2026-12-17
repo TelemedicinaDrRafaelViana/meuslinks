@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TROQUE O TEXTO ABAIXO PELO NOME QUE VAI APARECER NA ABA DO NAVEGADOR -->
+  <title>Meus Links Dr.Rafael Viana</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+      color: #ffffff;
+
+      /* ===== IMAGEM DE FUNDO ===== */
+      /* Se sua imagem for PNG, troque 'fundo.jpg' por 'fundo.png' */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)), url('fundo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+
+      /* Cor reserva caso a imagem ainda não exista */
+      background-color: #111827;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 24px;
+      padding: 36px 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .foto {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.8);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    p.bio {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .links a {
+      display: block;
+      text-decoration: none;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 15px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .links a:hover {
+      background: rgba(255, 255, 255, 0.32);
+      transform: translateY(-2px);
+    }
+
+    .rodape {
+      margin-top: 28px;
+      font-size: 0.78rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- FOTO DE PERFIL: se não quiser foto, apague a linha <img> abaixo -->
+    <img src="perfil.jpg" alt="Foto de perfil" class="foto">
+
+    <!-- Dr.Rafael Viana -->
+    <h1>Dr.Rafael Viana</h1>
+
+    <!-- ''O que importa é invisivel aos olhos...'' / BIO -->
+    <p class="bio">Médico e Biomédico. Cuidado atento e respeitoso a cada paciente, unindo acolhimento humano à medicina baseada em evidências. </p>
+
+    <!-- ===== SEUS BOTÕES / LINKS ===== -->
+    <!-- Para criar um novo botão, copie uma linha <a href="...">...</a> e cole embaixo -->
+    <div class="links">
+      <a href="https://www.instagram.com/rafashv" target="_blank">📸 Instagram</a>
+      <a href="https://wa.me/5548988061988" target="_blank">💬 WhatsApp</a>
+      <a href="https://calendario.gestaods.com.br/?token=da37b2f145ba1ac68f732084d119ef5303b24681">🌐 Agenda de atendimentos</a>
+    </div>
+
+    <div class="rodape">Feito grátis no GitHub Pages</div>
+  </div>
+</body>
+</html>
